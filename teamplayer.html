@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Sports News Hub - Explore teams, players, and quick stats."/>
+  <title>Teams • Sports News Hub</title>
+  <link rel="stylesheet" href="./asset/css/style.css">
+</head>
+<body>
+  <!-- ============ HEADER / NAVBAR ============ -->
+        <header>
+        <nav class="navbar">
+            <div class="logo">
+             <img src="./asset/img/sports.png" alt="">
+                <h1>Sports<span>Hub</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="./newspage.html">News & Scores</a></li>
+                <!-- <li><a href="scores.html">Scores</a></li> -->
+                <li><a href="./teamplayer.html">Teams</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="search-bar">
+                <input type="text" placeholder="Search news, teams, players..." />
+                <button>Search</button>
+            </div>
+        </nav>
+    </header>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero-teams">
+    <div class="hero-content">
+      <h2>Teams & Players</h2>
+      <p>Explore top sports teams, their key players, and quick stats.</p>
+    </div>
+  </section>
+
+  <!-- ============ TEAMS SECTION ============ -->
+  <main class="teams-page">
+    <section class="teams-wrapper">
+      
+      <!-- Team Card 1 -->
+      <div class="team-card">
+        <img src="./asset/img/HD-wallpaper-manchester-united-f-c-logo-soccer-club-sport-emblem-man-united-united-love-manchester-united-heart-manchester-football.jpg" alt="Manchester United Logo" class="team-logo"/>
+        <h3 class="team-name">Manchester United</h3>
+        <p class="team-league">English Premier League</p>
+        <div class="team-stats">
+          <span><strong>Founded:</strong> 1878</span>
+          <span><strong>Championships:</strong> 20</span>
+          <span><strong>Top Player:</strong> Bruno Fernandes</span>
+        </div>
+        <!-- <button class="btn">View Squad</button> -->
+         <a href="#squad" class="btn">View Squad</a>
+
+      </div>
+
+      <!-- Team Card 2 -->
+      <div class="team-card">
+        <img src="./asset/img/LA.jpg" alt="Los Angeles Lakers Logo" class="team-logo"/>
+        <h3 class="team-name">Los Angeles Lakers</h3>
+        <p class="team-league">NBA Basketball League</p>
+        <div class="team-stats">
+          <span><strong>Founded:</strong> 1947</span>
+          <span><strong>Championships:</strong> 17</span>
+          <span><strong>Top Player:</strong> LeBron James</span>
+        </div>
+        <!-- <button class="btn">View Squad</button> -->
+         <a href="#squad" class="btn">View Squad</a>
+
+      </div>
+
+      <!-- Team Card 3 -->
+      <div class="team-card">
+        <img src="./asset/img/BARCELONA.jpeg" alt="FC Barcelona Logo" class="team-logo"/>
+        <h3 class="team-name">FC Barcelona</h3>
+        <p class="team-league">La Liga Spain</p>
+        <div class="team-stats">
+          <span><strong>Founded:</strong> 1899</span>
+          <span><strong>Championships:</strong> 26</span>
+          <span><strong>Top Player:</strong> Robert Lewandowski</span>
+        </div>
+        <!-- <button class="btn">View Squad</button> -->
+                  <a href="#squad" class="btn">View Squad</a>
+      </div>
+
+      <!-- Team Card 4 -->
+      <div class="team-card">
+        <img src="./asset/img/GSW.jpeg" alt="Golden State Warriors Logo" class="team-logo"/>
+        <h3 class="team-name">Golden State Warriors</h3>
+        <p class="team-league">NBA Basketball League</p>
+        <div class="team-stats">
+          <span><strong>Founded:</strong> 1946</span>
+          <span><strong>Championships:</strong> 7</span>
+          <span><strong>Top Player:</strong> Stephen Curry</span>
+        </div>
+        <!-- <button  class="btn">View Squad</button> -->
+         <a href="#squad" class="btn">View Squad</a>
+      </div>
+
+    </section>
+    <section id="squad" class="squad-section">
+  <h2 class="squad-title">Team Squads</h2>
+  <p class="squad-description">Check out the list of top players from our featured teams.</p>
+
+  <div class="squad-list">
+    <!-- Manchester United -->
+    <div class="squad-card">
+      <h3>Manchester United</h3>
+      <ul>
+        <li>Bruno Fernandes</li>
+        <li>Marcus Rashford</li>
+        <li>Casemiro</li>
+        <li>Raphaël Varane</li>
+        <li>Antony</li>
+      </ul>
+    </div>
+
+    <!-- Los Angeles Lakers -->
+    <div class="squad-card">
+      <h3>Los Angeles Lakers</h3>
+      <ul>
+        <li>LeBron James</li>
+        <li>Anthony Davis</li>
+        <li>D'Angelo Russell</li>
+        <li>Austin Reaves</li>
+        <li>Rui Hachimura</li>
+      </ul>
+    </div>
+
+    <!-- FC Barcelona -->
+    <div class="squad-card">
+      <h3>FC Barcelona</h3>
+      <ul>
+        <li>Robert Lewandowski</li>
+        <li>Pedri</li>
+        <li>Gavi</li>
+        <li>Frenkie de Jong</li>
+        <li>Raphinha</li>
+      </ul>
+    </div>
+
+    <!-- Golden State Warriors -->
+    <div class="squad-card">
+      <h3>Golden State Warriors</h3>
+      <ul>
+        <li>Stephen Curry</li>
+        <li>Klay Thompson</li>
+        <li>Draymond Green</li>
+        <li>Andrew Wiggins</li>
+        <li>Kevon Looney</li>
+      </ul>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 Sports News Hub. All Rights Reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link">Twitter</a>
+        <a href="#" class="social-link">Facebook</a>
+        <a href="#" class="social-link">Instagram</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
